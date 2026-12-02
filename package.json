@@ -1,0 +1,12 @@
+{
+  "name": "clinova-care",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MediVoice AI (Clinova) healthcare web application and OTP auth API",
+  "scripts": {
+    "start": "node scripts/start.js",
+    "start:frontend": "npm --prefix frontend start",
+    "start:backend": "npm --prefix backend start",
+    "dev:backend": "npm --prefix backend run dev"
+  }
+}

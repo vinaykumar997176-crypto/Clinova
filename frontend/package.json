@@ -1,0 +1,8 @@
+{
+  "name": "clinova-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve . --listen 4173"
+  }
+}

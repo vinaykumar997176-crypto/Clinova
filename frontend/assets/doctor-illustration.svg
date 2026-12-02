@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 260" role="img" aria-labelledby="title">
+  <title id="title">Clinova doctor illustration</title>
+  <path d="M37 260c6-53 34-82 83-82s77 29 83 82" fill="#0e9f87"/>
+  <path d="m84 183 36 39 36-39-15-16h-42z" fill="#f3c6a9"/>
+  <path d="m83 184 37 39-21 25-35-55zm74 0-37 39 21 25 35-55z" fill="#fff"/>
+  <path d="M77 91c0-36 19-58 44-58s44 22 44 58v31c0 34-20 58-44 58s-44-24-44-58z" fill="#f3c6a9"/>
+  <path d="M75 96c-8-50 13-72 48-72 31 0 51 18 44 68-7-7-13-19-15-31-16 13-42 19-76 17z" fill="#243d52"/>
+  <path d="M83 113c6-5 13-5 19 0m35 0c6-5 13-5 19 0" fill="none" stroke="#243d52" stroke-linecap="round" stroke-width="4"/>
+  <path d="M105 145c9 7 21 7 30 0" fill="none" stroke="#b65d56" stroke-linecap="round" stroke-width="4"/>
+  <path d="m94 192 26 31-18 17-28-39zm52 0-26 31 18 17 28-39z" fill="#f5fbfa"/>
+  <path d="M100 202v27m40-27v27" fill="none" stroke="#0e9f87" stroke-linecap="round" stroke-width="4"/>
+  <path d="M120 226v16c0 13 19 13 19 0v-8" fill="none" stroke="#f3c6a9" stroke-linecap="round" stroke-width="5"/>
+  <circle cx="139" cy="232" r="6" fill="none" stroke="#f3c6a9" stroke-width="4"/>
+  <path d="M112 98h-7m30 0h-7" stroke="#243d52" stroke-linecap="round" stroke-width="3"/>
+</svg>

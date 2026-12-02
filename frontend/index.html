@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#073b3a">
+  <title>MediVoice AI — Connected Clinic &amp; Patient Care</title>
+  <link rel="icon" href="assets/clinova-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="site-nav-top">
+      <a class="site-brand" href="#home" aria-label="MediVoice AI home">
+        <img src="assets/clinova-mark.svg" alt="">
+        <span>MediVoice <strong>AI</strong></span>
+      </a>
+      <button class="site-menu-toggle" id="siteMenuToggle" type="button" aria-label="Open navigation menu" aria-controls="siteNavLinks" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+    <div class="site-nav-links" id="siteNavLinks">
+      <a href="#home">Home</a>
+      <a href="#features">Platform</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#ai-receptionist">AI Receptionist</a>
+      <div class="site-nav-actions">
+        <a class="site-login" href="#login" data-open-login="login">Sign in</a>
+        <a class="site-get-started" href="#register" data-open-login="register">Create account</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main class="landing-page" id="landingPage">
+  <section class="landing-hero" id="home" aria-labelledby="heroTitle">
+    <div class="hero-ambient" aria-hidden="true"></div>
+    <div class="landing-hero-inner">
+      <div class="landing-hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> SMART CLINIC &amp; PATIENT EXPERIENCE</p>
+        <h1 id="heroTitle">Healthcare that feels <span>effortless to reach.</span></h1>
+        <p class="landing-lead">Book real-time specialist slots, verify with your email in seconds, and manage appointments, live clinic queues, and visit records from one connected workspace.</p>
+        <div class="landing-hero-actions">
+          <button class="button button-primary" type="button" data-quick-book>
+            <span>Book an appointment</span>
+            <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg>
+          </button>
+          <a class="button button-secondary" href="#ai-receptionist">
+            <span class="play-badge" aria-hidden="true">
+              <svg viewBox="0 0 16 16" width="11" height="11" fill="currentColor"><path d="M4 3.2v9.6L13 8 4 3.2z"/></svg>
+            </span>
+            <span>Try AI receptionist</span>
+          </a>
+          <button class="button button-ghost" type="button" data-open-staff>Staff dashboard</button>
+        </div>
+
+        <div class="hero-metrics" aria-label="Clinic highlights">
+          <div class="hero-metric">
+            <strong id="heroDoctorCount">3</strong>
+            <span>Specialists ready</span>
+          </div>
+          <div class="hero-metric">
+            <strong>18 min</strong>
+            <span>Avg clinic wait</span>
+          </div>
+          <div class="hero-metric">
+            <strong>4.9 ★</strong>
+            <span>Patient rating</span>
+          </div>
+          <div class="hero-metric">
+            <strong>Cloud</strong>
+            <span>Supabase synced</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="landing-hero-visual">
+        <div class="hero-visual-backdrop"></div>
+        <img src="assets/doctor-photo.jpg" alt="Smiling Indian doctor in navy-blue medical scrubs" fetchpriority="high" decoding="async" width="960" height="640">
+
+        <div class="hero-floating-status">
+          <span class="status-pulse" aria-hidden="true"></span>
+          <div>
+            <strong>Live Clinic Status</strong>
+            <small>Dr. Aditi Sharma · Available now</small>
+          </div>
+        </div>
+
+        <div class="hero-slot-card">
+          <div class="hero-slot-head">
+            <span>Today’s Next Slots</span>
+            <button type="button" data-quick-book>All slots →</button>
+          </div>
+          <div class="hero-slot-pills" id="heroSlotPills">
+            <button type="button" class="slot-pill" data-hero-slot="10:30" data-hero-doctor="Dr. Aditi Sharma">10:30 AM</button>
+            <button type="button" class="slot-pill" data-hero-slot="11:30" data-hero-doctor="Dr. Rahul Mehta">11:30 AM</button>
+            <button type="button" class="slot-pill" data-hero-slot="14:30" data-hero-doctor="Dr. Neha Verma">02:30 PM</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="landing-section about-section" id="about" aria-labelledby="aboutTitle">
+    <div class="section-inner">
+      <div class="about-layout">
+        <div>
+          <p class="eyebrow">DESIGNED FOR MODERN CLINICS</p>
+          <h2 id="aboutTitle">One calm interface for patients and care teams.</h2>
+        </div>
+        <div class="about-copy">
+          <p>MediVoice AI bridges patient self-service with real clinic operations. Patients register once with email verification, choose live time slots without double-booking, and keep upcoming visits and records close at hand.</p>
+          <p>Clinic staff get a unified operational view—live queue tokens, doctor availability toggles, appointment approvals, and clinic settings—without switching tools.</p>
+          <a class="text-link" href="#how-it-works">Explore the patient journey →</a>
+        </div>
+      </div>
+
+      <div class="benefit-strip">
+        <div class="benefit-item">
+          <span class="benefit-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg>
+          </span>
+          <div>
+            <strong>Email-verified access</strong>
+            <span>Supabase sign-up, password login &amp; 6-digit email OTP</span>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <span class="benefit-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></svg>
+          </span>
+          <div>
+            <strong>Conflict-free booking</strong>
+            <span>Live slot availability prevents double-booked doctors</span>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <span class="benefit-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/></svg>
+          </span>
+          <div>
+            <strong>Live clinic operations</strong>
+            <span>Queue monitor, doctor status &amp; patient records</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="landing-section features-section" id="features" aria-labelledby="featuresTitle">
+    <div class="section-inner">
+      <div class="section-heading">
+        <p class="eyebrow">CONNECTED CAPABILITIES</p>
+        <h2 id="featuresTitle">Everything your clinic needs, interactive by default.</h2>
+        <p>Click any module below to jump directly into booking, doctor availability, AI triage, or the staff operations console.</p>
+      </div>
+      <div class="landing-features-grid">
+        <article class="landing-feature feature-interactive" data-feature-action="book" tabindex="0" role="button">
+          <div class="feature-top">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18M8 14h3m2 0h3"/></svg>
+            </span>
+            <span class="feature-pill live">Interactive</span>
+          </div>
+          <h3>Smart Slot Booking</h3>
+          <p>Select a specialist, inspect open time chips, and reserve a confirmed visit stored in Supabase.</p>
+          <span class="feature-cta">Open booking →</span>
+        </article>
+
+        <article class="landing-feature feature-interactive" data-feature-action="auth" tabindex="0" role="button">
+          <div class="feature-top">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <span class="feature-pill live">Supabase Auth</span>
+          </div>
+          <h3>Email Registration &amp; Portal</h3>
+          <p>Register with email verification, sign in with password or 6-digit email code, and manage your visits.</p>
+          <span class="feature-cta">Sign in or register →</span>
+        </article>
+
+        <article class="landing-feature feature-interactive" data-feature-action="doctors" tabindex="0" role="button">
+          <div class="feature-top">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M16 11h6"/></svg>
+            </span>
+            <span class="feature-pill live">Live Roster</span>
+          </div>
+          <h3>Doctor Directory</h3>
+          <p>Browse physician specialties, ratings, hours, and real-time availability before picking a slot.</p>
+          <span class="feature-cta">Browse doctors →</span>
+        </article>
+
+        <article class="landing-feature feature-interactive" data-feature-action="ai" tabindex="0" role="button">
+          <div class="feature-top">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"/></svg>
+            </span>
+            <span class="feature-pill demo">Interactive Demo</span>
+          </div>
+          <h3>AI Triage &amp; Receptionist</h3>
+          <p>Test instant care routing, queue inquiries, and guided appointment handoffs right on the page.</p>
+          <span class="feature-cta">Try AI console →</span>
+        </article>
+
+        <article class="landing-feature feature-interactive" data-feature-action="queue" tabindex="0" role="button">
+          <div class="feature-top">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>
+            </span>
+            <span class="feature-pill live">Staff Console</span>
+          </div>
+          <h3>Live Queue &amp; Tokens</h3>
+          <p>Track waiting patients, advance tokens to consulting, and clear completed visits in real time.</p>
+          <span class="feature-cta">Open queue monitor →</span>
+        </article>
+
+        <article class="landing-feature feature-interactive" data-feature-action="records" tabindex="0" role="button">
+          <div class="feature-top">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h2"/></svg>
+            </span>
+            <span class="feature-pill live">Cloud Records</span>
+          </div>
+          <h3>Visit Summaries &amp; Records</h3>
+          <p>Review clinical notes and prescriptions in a structured summary drawer linked to your visits.</p>
+          <span class="feature-cta">View records demo →</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="landing-section doctors-section" id="doctors" aria-labelledby="doctorsTitle">
+    <div class="section-inner">
+      <div class="section-heading-row">
+        <div>
+          <p class="eyebrow">SPECIALIST CARE TEAM</p>
+          <h2 id="doctorsTitle">Choose your doctor and book directly.</h2>
+        </div>
+        <button class="button button-secondary" type="button" data-quick-book>Open full schedule →</button>
+      </div>
+      <div class="doctors-grid" id="landingDoctorsGrid"></div>
+    </div>
+  </section>
+
+  <section class="landing-section how-section" id="how-it-works" aria-labelledby="howTitle">
+    <div class="section-inner">
+      <div class="section-heading">
+        <p class="eyebrow">FOUR SIMPLE STEPS</p>
+        <h2 id="howTitle">From registration to consultation in under a minute.</h2>
+      </div>
+      <ol class="steps-grid">
+        <li>
+          <span>01</span>
+          <h3>Register with email</h3>
+          <p>Create your patient account with email verification or passwordless 6-digit email OTP.</p>
+        </li>
+        <li>
+          <span>02</span>
+          <h3>Pick a specialist</h3>
+          <p>Compare doctor availability, working hours, and consultation details.</p>
+        </li>
+        <li>
+          <span>03</span>
+          <h3>Reserve an open slot</h3>
+          <p>Choose an available date and time pill—taken slots are blocked automatically.</p>
+        </li>
+        <li>
+          <span>04</span>
+          <h3>Track &amp; manage visits</h3>
+          <p>Reschedule, cancel, or check live clinic queue progress from your portal.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="landing-section receptionist-section" id="ai-receptionist" aria-labelledby="receptionistTitle">
+    <div class="section-inner receptionist-bento">
+      <div class="receptionist-copy">
+        <p class="eyebrow">INTERACTIVE AI RECEPTIONIST</p>
+        <h2 id="receptionistTitle">Instant guidance for appointments, doctors, and wait times.</h2>
+        <p>Ask our clinic assistant about doctor availability, live queue wait times, or start an appointment directly. Pick a sample prompt to preview how MediVoice AI routes patient requests.</p>
+        <div class="ai-prompt-chips">
+          <button type="button" class="prompt-chip" data-ai-preview="Who is available today?">Who is available today?</button>
+          <button type="button" class="prompt-chip" data-ai-preview="Book a dental checkup">Book a dental checkup</button>
+          <button type="button" class="prompt-chip" data-ai-preview="What is the current wait time?">Current wait time?</button>
+        </div>
+        <div class="receptionist-actions">
+          <button class="button button-primary" type="button" onclick="toggleChat(true)">Launch full AI assistant</button>
+          <button class="button button-secondary" type="button" data-quick-book>Skip to booking</button>
+        </div>
+      </div>
+
+      <div class="ai-console-card" aria-live="polite">
+        <div class="ai-console-head">
+          <div class="ai-wave" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div>
+            <strong>MediVoice Receptionist</strong>
+            <small>● Interactive Triage Preview</small>
+          </div>
+        </div>
+        <div class="ai-console-messages" id="aiConsoleMessages">
+          <div class="console-msg bot">Hello! Tell me what care you need—for example, a general checkup, dental visit, or cardiology consultation—and I’ll route you to the next open slot.</div>
+        </div>
+        <form class="ai-console-form" id="aiPreviewForm">
+          <input id="aiPreviewInput" type="text" placeholder="Ask about doctors, slots, or queue..." autocomplete="off">
+          <button type="submit" aria-label="Send message">Send</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="landing-section why-section" aria-labelledby="whyTitle">
+    <div class="section-inner">
+      <div class="section-heading">
+        <p class="eyebrow">WHY MEDIVOICE AI</p>
+        <h2 id="whyTitle">Built for reliability, clarity, and speed.</h2>
+      </div>
+      <div class="why-grid">
+        <article>
+          <span>01</span>
+          <h3>Zero dead ends</h3>
+          <p>Every button routes cleanly to booking, registration, doctor schedules, or live clinic tools.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Email-first auth</h3>
+          <p>No SMS gateway dependency—patients verify and sign in cleanly via Supabase email auth.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Cloud storage</h3>
+          <p>Appointments, profiles, doctors, and visit summaries persist cleanly in Supabase Postgres.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Responsive everywhere</h3>
+          <p>Adaptive grids, accessible focus states, and touch-friendly drawers across every screen size.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="landing-cta" id="contact" aria-labelledby="ctaTitle">
+    <div class="section-inner cta-inner">
+      <div>
+        <p class="eyebrow">READY WHEN YOU ARE</p>
+        <h2 id="ctaTitle">Create your patient account or explore the clinic console.</h2>
+        <p>Sign up with your email in seconds to book and manage appointments stored in Supabase.</p>
+      </div>
+      <div class="cta-actions">
+        <button class="button button-light" type="button" data-open-login="register">Create account →</button>
+        <button class="button button-outline-light" type="button" data-open-staff>Explore staff demo</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="legal">
+  <div class="section-inner footer-main">
+    <a class="site-brand footer-brand" href="#home">
+      <img src="assets/clinova-mark.svg" alt="">
+      <span>MediVoice <strong>AI</strong></span>
+    </a>
+    <p>Connected clinic scheduling, patient portal, and staff operations.</p>
+    <nav aria-label="Footer navigation">
+      <a href="#about">About us</a>
+      <a href="#doctors">Doctors</a>
+      <button type="button" class="footer-link-btn" data-info-modal="privacy">Privacy policy</button>
+      <button type="button" class="footer-link-btn" data-info-modal="terms">Terms and conditions</button>
+      <button type="button" class="footer-link-btn" data-info-modal="support">Help and support</button>
+      <a href="#staff" data-open-staff>Clinic staff demo</a>
+    </nav>
+  </div>
+  <div class="section-inner footer-disclaimer">
+    Demo clinic schedules and sample records are provided alongside live Supabase email authentication and Postgres storage. Supply production clinic legal policies before clinical deployment.
+  </div>
+  <div class="footer-bottom">
+    <div class="section-inner">© 2026 MediVoice AI · Powered by Supabase Auth &amp; Postgres</div>
+  </div>
+</footer>
+
+<main class="auth-shell" id="authShell" hidden>
+  <section class="auth-card" id="login" aria-labelledby="authTitle">
+    <div class="auth-card-top">
+      <img class="auth-logo" src="assets/clinova-mark.svg" alt="">
+      <a class="auth-back" href="#home" data-return-home>← Back to home</a>
+    </div>
+    <p class="auth-eyebrow">PATIENT ACCOUNT</p>
+    <h1 id="authTitle">Sign in to MediVoice AI</h1>
+    <p class="auth-copy" id="authSubtitle">Use your email address to book appointments, check live slots, and view visit records.</p>
+
+    <div class="auth-notice-banner" id="supabaseStatusBanner" hidden></div>
+
+    <div class="auth-tabs" role="tablist" aria-label="Authentication mode">
+      <button type="button" class="auth-tab is-active" role="tab" aria-selected="true" data-auth-mode="login">Sign In</button>
+      <button type="button" class="auth-tab" role="tab" aria-selected="false" data-auth-mode="register">Register</button>
+      <button type="button" class="auth-tab" role="tab" aria-selected="false" data-auth-mode="otp">Email Code</button>
+    </div>
+
+    <form id="loginForm">
+      <label for="loginEmail">Email address</label>
+      <input id="loginEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+      <div class="label-row">
+        <label for="loginPassword">Password</label>
+        <button type="button" class="auth-link" id="forgotPasswordBtn">Forgot password?</button>
+      </div>
+      <input id="loginPassword" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" minlength="6" required>
+      <button class="auth-primary" id="loginSubmitBtn" type="submit">Sign In</button>
+    </form>
+
+    <form id="registerForm" hidden>
+      <label for="registerName">Full name</label>
+      <input id="registerName" name="fullName" type="text" autocomplete="name" placeholder="e.g. Aarav Sharma" minlength="2" maxlength="100" required>
+      <label for="registerEmail">Email address</label>
+      <input id="registerEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+      <label for="registerPhone">Phone number <small>(optional, for clinic reminders)</small></label>
+      <input id="registerPhone" name="phone" type="tel" autocomplete="tel" placeholder="+91 98765 43210" maxlength="20">
+      <label for="registerPassword">Create password</label>
+      <input id="registerPassword" name="password" type="password" autocomplete="new-password" placeholder="At least 6 characters" minlength="6" required>
+      <button class="auth-primary" id="registerSubmitBtn" type="submit">Create Patient Account</button>
+    </form>
+
+    <form id="emailOtpRequestForm" hidden>
+      <label for="otpEmail">Email address</label>
+      <input id="otpEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+      <label for="otpFullName">Full name <small>(for new accounts)</small></label>
+      <input id="otpFullName" name="fullName" type="text" autocomplete="name" placeholder="Your full name">
+      <button class="auth-primary" id="sendEmailOtpBtn" type="submit">Send 6-Digit Email Code</button>
+    </form>
+
+    <form id="emailOtpVerifyForm" hidden>
+      <p class="otp-destination">Enter the 6-digit code sent to <strong id="otpEmailTarget"></strong></p>
+      <label for="emailOtpCode">6-digit verification code</label>
+      <input id="emailOtpCode" name="otp" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" placeholder="••••••" required>
+      <button class="auth-primary" id="verifyEmailOtpBtn" type="submit">Verify &amp; Continue</button>
+      <div class="otp-actions">
+        <button type="button" class="auth-link" id="changeOtpEmailBtn">Change email</button>
+        <button type="button" class="auth-link" id="resendEmailOtpBtn">Resend code</button>
+      </div>
+    </form>
+
+    <div class="verify-pending-box" id="verifyPendingBox" hidden>
+      <p>We sent a confirmation link to <strong id="pendingVerifyEmail"></strong>. Click the link in your inbox, then sign in below.</p>
+      <div class="otp-actions">
+        <button type="button" class="auth-link" id="resendConfirmationBtn">Resend confirmation email</button>
+        <button type="button" class="auth-link" id="goToSignInBtn">Go to Sign In →</button>
+      </div>
+    </div>
+
+    <p class="auth-feedback" id="authFeedback" role="status" aria-live="polite"></p>
+    <div class="auth-alt-actions">
+      <button type="button" class="auth-secondary-btn" id="continueGuestDemoBtn">Preview Booking &amp; Staff Demo without signing in</button>
+    </div>
+    <p class="auth-privacy">Secured with Supabase Email Authentication. Your email and appointment data stay private to your account.</p>
+  </section>
+</main>
+
+<main class="patient-portal" id="patientPortal" hidden>
+  <header class="portal-header">
+    <a class="portal-brand" href="#home" data-return-home aria-label="MediVoice AI home">
+      <img src="assets/clinova-mark.svg" alt="">
+      <span>MediVoice <strong>AI</strong></span>
+    </a>
+    <div class="portal-header-actions">
+      <button class="portal-secondary-btn" type="button" onclick="toggleChat(true)">AI Assistant</button>
+      <button class="portal-secondary-btn" type="button" data-return-home>Public site</button>
+      <button class="portal-logout" id="logoutButton" type="button">Sign out</button>
+    </div>
+  </header>
+
+  <section class="portal-content">
+    <div class="portal-hero-row">
+      <div>
+        <p class="portal-eyebrow">PATIENT PORTAL</p>
+        <h1>Welcome, <span id="patientName">Patient</span></h1>
+        <p class="portal-subtitle">Manage your clinic appointments, profile, and visit summaries.</p>
+      </div>
+      <button class="add-btn portal-main-cta" id="patientBookAppointment" type="button">＋ Book appointment</button>
+    </div>
+
+    <div class="portal-profile">
+      <span class="portal-avatar" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </span>
+      <div class="portal-profile-info">
+        <strong id="patientEmail"></strong>
+        <small id="patientPhoneDisplay">No phone number added yet</small>
+      </div>
+      <span class="verified-badge" id="patientVerifiedBadge">Email verified</span>
+      <button type="button" class="portal-edit-btn" id="toggleEditProfileBtn">Edit profile</button>
+    </div>
+
+    <form class="portal-profile-editor" id="profileEditorForm" hidden>
+      <div class="field">
+        <label for="editProfileName">Full name</label>
+        <input id="editProfileName" name="fullName" type="text" required maxlength="100">
+      </div>
+      <div class="field">
+        <label for="editProfilePhone">Phone number</label>
+        <input id="editProfilePhone" name="phone" type="tel" maxlength="20" placeholder="+91 98765 43210">
+      </div>
+      <div class="profile-editor-actions">
+        <button type="button" class="cancel" id="cancelEditProfileBtn">Cancel</button>
+        <button type="submit" class="add-btn" id="saveProfileBtn">Save profile</button>
+      </div>
+    </form>
+
+    <section class="portal-card" aria-labelledby="appointmentsTitle">
+      <div class="portal-card-heading">
+        <div>
+          <p class="portal-eyebrow">YOUR CARE SCHEDULE</p>
+          <h2 id="appointmentsTitle">Appointments</h2>
+        </div>
+        <div class="portal-tabs" id="portalApptTabs" role="tablist">
+          <button type="button" class="portal-tab is-active" data-appt-filter="upcoming">Upcoming</button>
+          <button type="button" class="portal-tab" data-appt-filter="past">Past</button>
+          <button type="button" class="portal-tab" data-appt-filter="cancelled">Cancelled</button>
+        </div>
+        <span class="appointment-count" id="patientAppointmentCount">0 upcoming</span>
+      </div>
+      <div id="patientAppointments" class="portal-appointments"></div>
+      <p class="portal-demo-note" id="portalStorageNote">Synced with Supabase Postgres for your verified email account.</p>
+    </section>
+
+    <div class="portal-service-grid">
+      <article>
+        <span aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M16 11h6"/></svg>
+        </span>
+        <h2>Browse specialists</h2>
+        <p>Compare available doctors and pick an open consultation slot directly.</p>
+        <button type="button" class="portal-card-action" id="portalBrowseDoctorsBtn">Choose a doctor →</button>
+      </article>
+      <article>
+        <span aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h2"/></svg>
+        </span>
+        <h2>Medical records</h2>
+        <p>View visit summaries and prescriptions linked to your patient account.</p>
+        <button type="button" class="portal-card-action" id="portalViewRecordsBtn">View my records →</button>
+      </article>
+    </div>
+  </section>
+</main>
+
+<div class="app" id="adminApp" hidden>
+  <aside class="sidebar">
+    <div class="brand">
+      <img class="brand-mark" src="assets/clinova-mark.svg" alt="MediVoice AI healthcare mark">
+      <h2>MEDIVOICE AI</h2>
+      <p id="sidebarClinicName">Clinova Healthcare</p>
+    </div>
+    <nav class="nav" id="nav">
+      <button class="active" data-page="Dashboard">
+        <span class="ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg></span>
+        <span class="label">Dashboard</span>
+      </button>
+      <button data-page="Appointments">
+        <span class="ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>
+        <span class="label">Appointments</span>
+      </button>
+      <button data-page="Patients">
+        <span class="ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+        <span class="label">Patients</span>
+      </button>
+      <button data-page="Doctors">
+        <span class="ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M16 11h6"/></svg></span>
+        <span class="label">Doctors</span>
+      </button>
+      <button data-page="Queue Monitor">
+        <span class="ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></span>
+        <span class="label">Queue Monitor</span>
+        <span class="badge" id="sidebarQueueBadge">Live</span>
+      </button>
+      <button data-page="Medical Records">
+        <span class="ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></span>
+        <span class="label">Medical Records</span>
+      </button>
+      <button data-page="Notifications">
+        <span class="ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span>
+        <span class="label">Notifications</span>
+        <span class="badge" id="sidebarNotifBadge">4</span>
+      </button>
+      <button data-page="Reports">
+        <span class="ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10M12 20V4M6 20v-6"/></svg></span>
+        <span class="label">Reports</span>
+      </button>
+      <button data-page="Settings">
+        <span class="ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 0 1 0 4h-.09c-.66 0-1.25.4-1.51 1z"/></svg></span>
+        <span class="label">Settings</span>
+      </button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="ai-mini">
+        <div class="bot">AI</div>
+        <strong>AI Receptionist</strong>
+        <p>Context-aware clinic assistant connected to live queue &amp; slots.</p>
+        <button class="talk" type="button" onclick="toggleChat(true)">Open assistant</button>
+      </div>
+      <div class="copyright">© 2026 MediVoice AI</div>
+    </div>
+  </aside>
+  <button id="dashboardScrim" class="dashboard-scrim" type="button" aria-label="Close dashboard navigation" tabindex="-1"></button>
+  <main class="main">
+    <header class="topbar">
+      <button class="dashboard-menu-toggle" id="dashboardMenuToggle" type="button" aria-label="Open dashboard navigation" aria-expanded="false">☰</button>
+      <label class="search">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <input id="globalSearch" placeholder="Search patients, doctors, appointments..." />
+      </label>
+      <div class="top-actions">
+        <button class="icon-btn" type="button" onclick="showPage('Notifications')" aria-label="Notifications">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          <span class="dot" id="topbarNotifDot">4</span>
+        </button>
+        <div class="profile">
+          <div class="avatar" id="topbarAvatar">VK</div>
+          <div class="details">
+            <strong id="topbarAdminName">Vinay Kumar</strong>
+            <small>Clinic Admin</small>
+          </div>
+        </div>
+        <button class="portal-logout" type="button" data-return-home>Public site</button>
+      </div>
+    </header>
+    <div id="pageContent"></div>
+  </main>
+</div>
+
+<div class="chat" id="chat">
+  <div class="chat-head">
+    <div class="bot">MV</div>
+    <div>
+      <strong>MediVoice AI Assistant</strong>
+      <small>● Live clinic helper</small>
+    </div>
+    <button type="button" aria-label="Close assistant" class="chat-close-btn" onclick="toggleChat(false)">×</button>
+  </div>
+  <div class="chat-body" id="chatBody">
+    <div class="bubble">Hello! I’m connected to your clinic schedule and live queue. How can I help you today?</div>
+    <div class="chat-suggestions">
+      <button type="button" onclick="chatQuick('Book an appointment')">Book Appointment</button>
+      <button type="button" onclick="chatQuick('Check queue')">Check Queue</button>
+      <button type="button" onclick="chatQuick('Doctor availability')">Doctors Available</button>
+    </div>
+  </div>
+  <form class="chat-form" id="chatForm">
+    <input id="chatInput" placeholder="Ask about slots, doctors, or queue..." autocomplete="off">
+    <button type="submit" aria-label="Send">➤</button>
+  </form>
+</div>
+
+<div class="modal-bg" id="modalBg">
+  <div class="modal modal-wide" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-header">
+      <div>
+        <p class="eyebrow" style="margin-bottom:4px">CLINIC SCHEDULING</p>
+        <h2 id="modalTitle">Book Appointment</h2>
+      </div>
+      <button type="button" class="modal-close-icon" onclick="closeModal()" aria-label="Close modal">×</button>
+    </div>
+    <form id="appointmentForm">
+      <input type="hidden" id="rescheduleAppointmentId" name="rescheduleId" value="">
+      <div class="form-grid">
+        <div class="field">
+          <label for="appointmentPatient">Patient name</label>
+          <input id="appointmentPatient" name="patient" required placeholder="Full name">
+        </div>
+        <div class="field">
+          <label for="appointmentPhone">Phone number</label>
+          <input id="appointmentPhone" name="phone" type="tel" inputmode="tel" minlength="7" maxlength="20" required placeholder="+91 98765 43210">
+        </div>
+        <div class="field">
+          <label for="appointmentDoctor">Doctor</label>
+          <select id="appointmentDoctor" name="doctor">
+            <option>Dr. Aditi Sharma</option>
+            <option>Dr. Rahul Mehta</option>
+            <option>Dr. Neha Verma</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="appointmentType">Visit type</label>
+          <select id="appointmentType" name="type">
+            <option>General Checkup</option>
+            <option>Dental Care</option>
+            <option>Cardiology Consult</option>
+            <option>Consultation</option>
+            <option>Follow-up</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="appointmentDate">Preferred date</label>
+          <input id="appointmentDate" type="date" name="date" required>
+        </div>
+        <div class="field">
+          <label for="appointmentTime">Selected time</label>
+          <input id="appointmentTime" type="time" name="time" required readonly>
+        </div>
+        <div class="field full">
+          <label>Choose an available time slot <small id="slotAvailabilityStatus" style="font-weight:500;color:var(--muted)"></small></label>
+          <div class="slot-picker-grid" id="slotPickerGrid"></div>
+        </div>
+        <div class="field full">
+          <label for="appointmentNotes">Symptoms or visit notes <small>(optional)</small></label>
+          <input id="appointmentNotes" name="notes" type="text" maxlength="300" placeholder="Brief reason for visit...">
+        </div>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="cancel" onclick="closeModal()">Cancel</button>
+        <button type="submit" class="add-btn" id="saveAppointmentBtn">Confirm Appointment</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal-bg" id="infoModalBg">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="infoModalTitle">
+    <div class="modal-header">
+      <h2 id="infoModalTitle">Details</h2>
+      <button type="button" class="modal-close-icon" onclick="closeInfoModal()" aria-label="Close dialog">×</button>
+    </div>
+    <div id="infoModalBody" class="info-modal-body"></div>
+    <div class="modal-actions" id="infoModalActions">
+      <button type="button" class="add-btn" onclick="closeInfoModal()">Done</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>
